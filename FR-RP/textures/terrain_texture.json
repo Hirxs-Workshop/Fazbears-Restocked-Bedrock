@@ -4,6 +4,11 @@
     "num_mip_levels": 4,
     "padding": 8,
     "texture_data": {
+        "its_me": {
+            "textures": [
+                "textures/blocks/reworked/its_me"
+            ]
+        },
         "kitchencounter": {
             "textures": [
                 "textures/blocks/reworked/kitchen/kitchencounter"
